@@ -96,9 +96,16 @@ The application is deployed and accessible online:
 
 **Login Page:** https://food-aid-distribution-system.ethiodeploy.app/login
 
-For testing, use the dedicated demo account provided separately by the project team.
+### Demo Account
 
-> Do not publish production administrator passwords or private credentials in this repository.
+Use the following credentials to explore the application:
+
+| Field | Credentials |
+|---|---|
+| Username (National ID) | `123456789` |
+| Password | `123456789` |
+
+> **Note:** This is a demonstration account provided for testing the application. Do not use this account for real data or sensitive operations.
 
 ## 💻 Installation & Setup
 
