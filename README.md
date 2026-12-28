@@ -1,14 +1,21 @@
 # 🍲 Food Aid Distribution Management System
 
-\<p align="center">   A Laravel-based web application designed to manage and organize food aid distribution to families in Gaza. \</p>
+<p align="center">
+  A Laravel-based web application designed to manage and organize food aid distribution to families in Gaza.
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white](https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge\&logo=laravel\&logoColor=white)" alt="Laravel 13">   \<img src="[https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" alt="PHP 8.4+">   \<img src="[https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL">   \<img src="[https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)" alt="In Development"> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 13">
+  <img src="https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.4+">
+  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" alt="In Development">
+</p>
 
 ---
 
 ## 📖 About the Project
 
-The **Food Aid Distribution Management System** is a web-based platform developed to improve the organization, management, and tracking of food aid distribution.
+The **Food Aid Distribution Management System** is a web-based platform developed to improve the organization, management, and tracking of food aid distribution to families in Gaza.
 
 The system helps administrators and employees manage beneficiary families, organize food packages, monitor inventory, and track distribution operations while providing citizens with access to their relevant information.
 
@@ -50,18 +57,22 @@ The system helps administrators and employees manage beneficiary families, organ
 - Maintain audit history.
 - Monitor distribution activities.
 
+---
+
 ## 🛠️ Technologies Used
 
-| Technology   | Purpose                      |
-| ------------ | ---------------------------- |
-| Laravel 13   | Backend Framework            |
-| PHP 8.4+     | Server-side Programming      |
-| MySQL        | Database Management          |
-| Blade        | Template Engine              |
-| Livewire     | Dynamic UI Components        |
-| JavaScript   | Frontend Interactivity       |
+| Technology | Purpose |
+|:---|:---|
+| Laravel 13 | Backend Framework |
+| PHP 8.4+ | Server-side Programming |
+| MySQL | Database Management |
+| Blade | Template Engine |
+| Livewire | Dynamic UI Components |
+| JavaScript | Frontend Interactivity |
 | HTML5 & CSS3 | Frontend Structure & Styling |
-| Vite         | Asset Bundling               |
+| Vite | Asset Bundling |
+
+---
 
 ## ⚙️ Installation & Setup
 
@@ -71,9 +82,6 @@ Follow these steps to run the project locally.
 
 ```bash
 git clone https://github.com/yazannazzal321/food-aid-distribution-system.git
-```
-
-```bash
 cd food-aid-distribution-system
 ```
 
@@ -99,7 +107,7 @@ Copy the example environment file:
 cp .env.example .env
 ```
 
-On Windows PowerShell, you can use:
+On Windows PowerShell:
 
 ```powershell
 Copy-Item .env.example .env
@@ -155,6 +163,8 @@ Open your browser and visit:
 http://127.0.0.1:8000
 ```
 
+---
+
 ## 🗄️ Database Notes
 
 The repository includes `database/schema.sql`, which contains the database structure only.
@@ -171,6 +181,8 @@ It does **not** contain:
 
 The current migrations do not yet cover every application table. Use the supplied SQL schema when setting up a fresh database.
 
+---
+
 ## 🧪 Testing
 
 Run the distribution receipt feature tests:
@@ -186,6 +198,8 @@ php artisan test --filter=DistributionReceiveTest
 
 These tests cover important distribution scenarios, including receipt confirmation and duplicate receipt prevention.
 
+---
+
 ## 🔐 Security & Privacy
 
 - Never commit your `.env` file.
@@ -194,16 +208,20 @@ These tests cover important distribution scenarios, including receipt confirmati
 - Each team member should use their own GitHub account and credentials.
 - Use authorized access when handling family and citizen information.
 
-## 👨‍💻 Team
+---
+
+## 👨‍💻 Team Members
 
 **University Graduation Project**
 
-Food Aid Distribution Management System
-
-Developed as a collaborative graduation project.
+| Name | Student ID |
+|:---|:---:|
+| Yazan Adli Nazzal | 120221235 |
+| Ahmad Monther Shoblaq | 120220369 |
+| Mohamed Essam Abushahla | 120220717 |
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with Laravel to support better organization of food aid distribution in Gaza.\</strong>
-\</p>
+<p align="center">
+  <strong>Built with Laravel to support better organization of food aid distribution in Gaza.</strong>
+</p>
