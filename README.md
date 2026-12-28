@@ -1,227 +1,266 @@
 # 🍲 Food Aid Distribution Management System
 
 <p align="center">
-  A Laravel-based web application designed to manage and organize food aid distribution to families in Gaza.
+  <img src="https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/PHP-8.4-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-8-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Status-Development-success?style=for-the-badge" alt="Status">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Laravel-13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 13">
-  <img src="https://img.shields.io/badge/PHP-8.4%2B-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP 8.4+">
-  <img src="https://img.shields.io/badge/MySQL-Database-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <img src="https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge" alt="In Development">
+  A web-based platform designed to organize, manage, and monitor food aid distribution to families in Gaza.
+</p>
+
+<p align="center">
+  <a href="https://food-aid-distribution-system.ethiodeploy.app">🌐 Live Demo</a> •
+  <a href="https://github.com/yazannazzal321/food-aid-distribution-system">GitHub Repository</a>
 </p>
 
 ---
 
-## 📖 About the Project
+## 🌍 About the Project
 
-The **Food Aid Distribution Management System** is a web-based platform developed to improve the organization, management, and tracking of food aid distribution to families in Gaza.
+The **Food Aid Distribution Management System** is a web application developed to improve the management and organization of food assistance distribution.
 
-The system helps administrators and employees manage beneficiary families, organize food packages, monitor inventory, and track distribution operations while providing citizens with access to their relevant information.
+The system aims to help administrators and employees manage family records, warehouses, food packages, and distribution cycles while ensuring that eligible families are selected fairly and that duplicate distributions are avoided.
+
+It also provides citizens with a portal to access relevant information about their family records and aid eligibility.
 
 ## ✨ Main Features
 
 ### 👨‍👩‍👧‍👦 Family Management
+- Register and manage family records.
+- Store family information and household details.
+- Manage family members and their information.
+- Track family status and eligibility information.
+- Validate family records and identify missing information.
 
-- Register and manage beneficiary families.
-- Manage family members and family information.
-- Validate family data.
-- Maintain beneficiary records.
-
-### 👥 User Management
-
-- Admin accounts.
-- Employee accounts.
-- Citizen accounts.
-- Role-based access and permissions.
-
-### 📦 Inventory & Package Management
-
+### 📦 Inventory Management
 - Manage warehouse inventory.
-- Create and manage food packages.
-- Track available quantities.
-- Organize package contents.
+- Add and update food items.
+- Monitor available quantities.
+- Track inventory transactions.
+- Manage food packages and package contents.
 
 ### 🔄 Distribution Management
-
-- Manage distribution cycles.
-- Automatically select eligible families.
-- Track distribution status.
-- Confirm package receipt.
+- Create and manage distribution cycles.
+- Select eligible families based on priority criteria.
+- Prevent duplicate distributions within the same cycle.
+- Track pending, received, and cancelled distributions.
 - Maintain distribution history.
 
-### 📊 Reports & Monitoring
+### 📊 Distribution Selection & Review
+- Automatically select eligible families.
+- Organize selected families according to priority.
+- Review family information before approval.
+- Track selection status and review history.
 
-- Generate family and distribution reports.
-- Review validation issues.
-- Maintain audit history.
+### 👤 Citizen Portal
+- Citizen login.
+- Access family-related information.
+- Check relevant aid and distribution information.
+- Submit family data correction requests.
+
+### 📈 Reports & Dashboard
+- View important system statistics.
 - Monitor distribution activities.
+- Track inventory information.
+- Review system records and activities.
 
----
+### 🔐 Security & Access Control
+- Role-based access control.
+- Separate administrator, employee, and citizen access.
+- Password hashing.
+- Account activation controls.
+- Authentication and protected routes.
 
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
-|:---|:---|
-| Laravel 13 | Backend Framework |
-| PHP 8.4+ | Server-side Programming |
-| MySQL | Database Management |
-| Blade | Template Engine |
-| Livewire | Dynamic UI Components |
-| JavaScript | Frontend Interactivity |
-| HTML5 & CSS3 | Frontend Structure & Styling |
-| Vite | Asset Bundling |
+|---|---|
+| Laravel 13 | Backend framework |
+| PHP 8.4 | Server-side programming |
+| MySQL | Database management |
+| Blade | Frontend templating |
+| HTML5 | Page structure |
+| CSS3 | Styling |
+| JavaScript | Interactive functionality |
+| Git & GitHub | Version control and collaboration |
+| EthioDeploy | Application hosting |
 
----
+## 🚀 Live Demo
 
-## ⚙️ Installation & Setup
+The application is deployed and accessible online:
 
-Follow these steps to run the project locally.
+**Website:** https://food-aid-distribution-system.ethiodeploy.app
+
+**Login Page:** https://food-aid-distribution-system.ethiodeploy.app/login
+
+For testing, use the dedicated demo account provided separately by the project team.
+
+> Do not publish production administrator passwords or private credentials in this repository.
+
+## 💻 Installation & Setup
+
+### Requirements
+
+Make sure the following tools are installed:
+
+- PHP 8.4 or later
+- Composer
+- Node.js and npm
+- MySQL
+- Git
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/yazannazzal321/food-aid-distribution-system.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
 cd food-aid-distribution-system
 ```
 
-### 2. Install Dependencies
-
-Install PHP dependencies:
+### 3. Install PHP Dependencies
 
 ```bash
 composer install
 ```
 
-Install frontend dependencies:
+### 4. Install Frontend Dependencies
 
 ```bash
 npm install
 ```
 
-### 3. Configure Environment
+### 5. Configure Environment Variables
 
-Copy the example environment file:
+Create your local environment file:
 
 ```bash
 cp .env.example .env
 ```
 
-On Windows PowerShell:
+Configure your database connection inside `.env`:
 
-```powershell
-Copy-Item .env.example .env
+```env
+APP_NAME="Food Aid Distribution System"
+APP_ENV=local
+APP_DEBUG=true
+APP_URL=http://127.0.0.1:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=food_aid_system
+DB_USERNAME=root
+DB_PASSWORD=
 ```
 
-### 4. Configure the Database
+Update the database credentials according to your local environment.
 
-Create a MySQL database named:
-
-```sql
-CREATE DATABASE food_aid_system;
-```
-
-Import the database structure from:
-
-```text
-database/schema.sql
-```
-
-Then configure your database credentials in the `.env` file.
-
-### 5. Generate Application Key
+### 6. Generate Application Key
 
 ```bash
 php artisan key:generate
 ```
 
-### 6. Build Frontend Assets
+### 7. Configure the Database
 
-```bash
-npm run build
+Create a MySQL database named:
+
+```text
+food_aid_system
 ```
 
-### 7. Create an Administrator Account
+Import the database schema or the provided database SQL file according to the project's database setup.
 
-Create your own administrator account using Laravel Tinker:
+**Important:** Do not import production data or real citizens' personal information into a public development environment.
 
-```bash
-php artisan tinker
-```
+### 8. Start the Application
 
-Create the account using the application's User model and the required fields.
-
-### 8. Run the Application
+Run:
 
 ```bash
 php artisan serve
 ```
 
-Open your browser and visit:
+In another terminal, run:
+
+```bash
+npm run dev
+```
+
+Open the application:
 
 ```text
 http://127.0.0.1:8000
 ```
 
----
+## 🗄️ Database
 
-## 🗄️ Database Notes
+The application uses MySQL to manage its data.
 
-The repository includes `database/schema.sql`, which contains the database structure only.
+Main database tables include:
 
-It does **not** contain:
-
-- Real family records.
-- Citizen information.
-- User accounts.
-- Distribution records.
-- Beneficiary data.
-
-**Important:** Import the schema into a new, empty database. Do not import it over an existing database containing data.
-
-The current migrations do not yet cover every application table. Use the supplied SQL schema when setting up a fresh database.
-
----
+- `users`
+- `families`
+- `family_members`
+- `aid_packages`
+- `inventory_items`
+- `inventory_transactions`
+- `package_items`
+- `package_batches`
+- `distributions`
+- `distribution_cycles`
+- `distribution_history`
+- `distribution_selections`
+- `distribution_selection_items`
+- `distribution_selection_history`
+- `family_data_reports`
+- `family_validation_issues`
 
 ## 🧪 Testing
 
-Run the distribution receipt feature tests:
+The project includes automated tests using Laravel's testing tools.
+
+Run the test suite:
 
 ```bash
-php artisan test --filter=DistributionReceiveTest
+php artisan test
 ```
 
-**Latest recorded test result:**
+## 🔒 Security & Privacy
 
-- 5 tests passed.
-- 26 assertions passed.
-
-These tests cover important distribution scenarios, including receipt confirmation and duplicate receipt prevention.
-
----
-
-## 🔐 Security & Privacy
-
-- Never commit your `.env` file.
-- Never upload database backups or real beneficiary information.
-- Do not publish passwords, API keys, or access tokens.
-- Each team member should use their own GitHub account and credentials.
-- Use authorized access when handling family and citizen information.
-
----
+- Passwords are stored using secure hashing.
+- Environment files and sensitive credentials must never be committed.
+- Real beneficiary information must not be exposed publicly.
+- Production and development environments should use separate credentials.
+- Public demonstrations should use dedicated demo accounts and fictional data.
 
 ## 👨‍💻 Team Members
 
-**University Graduation Project**
+This project was developed collaboratively by:
 
 | Name | Student ID |
-|:---|:---:|
+|---|---|
 | Yazan Adli Nazzal | 120221235 |
 | Ahmad Monther Shoblaq | 120220369 |
 | Mohamed Essam Abushahla | 120220717 |
 
+## 🎓 Project Purpose
+
+Developed as a university graduation project at the **Islamic University of Gaza**.
+
+The project aims to demonstrate how web technologies can support better organization, transparency, and management of food aid distribution.
+
 ---
 
 <p align="center">
-  <strong>Built with Laravel to support better organization of food aid distribution in Gaza.</strong>
+  Made with Laravel ❤️
+  <br>
+  Food Aid Distribution Management System
 </p>
